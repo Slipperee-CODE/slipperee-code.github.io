@@ -1,0 +1,18 @@
+ul {
+  /* Ensures bullets are visible outside the text block */
+  list-style-type: disc; 
+  padding-left: 25px; 
+}
+
+ul li {
+  /* Adds vertical space between each bulleted item */
+  margin-bottom: 16px; 
+}
+
+ul li::marker {
+  /* Makes the bullet white */
+  color: #ffffff; 
+  
+  /* Makes the bullet bigger */
+  font-size: 1.5em; 
+}
